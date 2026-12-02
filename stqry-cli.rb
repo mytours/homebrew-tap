@@ -5,20 +5,20 @@
 class StqryCli < Formula
   desc "STQRY Studio CLI - manage collections, screens, media, and content"
   homepage "https://developer.stqry.com/cli"
-  version "0.10.98"
+  version "0.10.99"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://downloads.stqry.com/stqry-cli/releases/v0.10.98/stqry-cli_darwin_amd64.tar.gz"
-      sha256 "37465d51d31b5c8cd0b0fd7503edea1da5f6e0e9b954af6a2025c2be4603c5c2"
+      url "https://downloads.stqry.com/stqry-cli/releases/v0.10.99/stqry-cli_darwin_amd64.tar.gz"
+      sha256 "a0e5b7aab31d8f59a8279206504ccfe1a8ebb2e17115ec65337540d390ca345e"
 
       define_method(:install) do
         bin.install "stqry"
       end
     end
     if Hardware::CPU.arm?
-      url "https://downloads.stqry.com/stqry-cli/releases/v0.10.98/stqry-cli_darwin_arm64.tar.gz"
-      sha256 "a40017ce90c0823b6a708ab71d2aa30ae94e19fcdf84936d9e6811a9a77380e2"
+      url "https://downloads.stqry.com/stqry-cli/releases/v0.10.99/stqry-cli_darwin_arm64.tar.gz"
+      sha256 "f5744b006ae6bbc591e0eaaf15a9ffe6056135ba422374059cf1990fa9892f13"
 
       define_method(:install) do
         bin.install "stqry"
@@ -28,15 +28,15 @@ class StqryCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://downloads.stqry.com/stqry-cli/releases/v0.10.98/stqry-cli_linux_amd64.tar.gz"
-      sha256 "8c3ea3e1475d87a7d7c811cdc44dedbf31266d7421e9d4e46000a06c920f0bda"
+      url "https://downloads.stqry.com/stqry-cli/releases/v0.10.99/stqry-cli_linux_amd64.tar.gz"
+      sha256 "a345405c2c7db80a9c3c7a5fc3d8472c7eded3d3effd4cf817c2f6f68e83762f"
       define_method(:install) do
         bin.install "stqry"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://downloads.stqry.com/stqry-cli/releases/v0.10.98/stqry-cli_linux_arm64.tar.gz"
-      sha256 "f8692ea7c24fdd7b0e077d06e10f4123a220e81a6f76ac3ac886d2feb9408eba"
+      url "https://downloads.stqry.com/stqry-cli/releases/v0.10.99/stqry-cli_linux_arm64.tar.gz"
+      sha256 "959e7ef8c82c0d79d7b16c09c1e0ede2209a2175729284b88949fc7f97c6bf25"
       define_method(:install) do
         bin.install "stqry"
       end
